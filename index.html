@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zenless Zone Zero - Portal Game</title>
+    <link rel="stylesheet" href="styles/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="header-container">
+        <div class="logo">
+          <img src="images/ZZZ Logo.png" alt="ZZZ Logo" class="logo-img" />
+          <h1>Zenless Zone Zero</h1>
+        </div>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <nav>
+          <ul class="nav-menu">
+            <li><a href="#beranda" class="nav-link">Beranda</a></li>
+            <li><a href="#tentang" class="nav-link">Tentang</a></li>
+            <li><a href="#karakter" class="nav-link">Karakter</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div id="content">
+        <article id="beranda">
+          <header>
+            <h2>Selamat Datang ke New Eridu</h2>
+          </header>
+          <div class="article-content">
+            <img src="images/ZZZ Logo.png" alt="ZZZ Logo" width="100" />
+            <p>
+              Jelajahi dunia futuristik penuh dengan Ethereal dan Hollow dalam
+              petualangan yang tak terlupakan
+            </p>
+          </div>
+        </article>
+
+        <article id="tentang">
+          <header>
+            <h2>Tentang Zenless Zone Zero</h2>
+          </header>
+          <div class="article-content">
+            <p>
+              <strong>Zenless Zone Zero (ZZZ)</strong> adalah game action RPG
+              revolusioner yang dikembangkan oleh HoYoverse. Berlatar di kota
+              futuristik New Eridu yang penuh dengan teknologi canggih dan
+              fenomena supernatural bernama Hollow.
+            </p>
+            <div class="highlight-box">
+              <h3>Fitur Utama Game</h3>
+              <ul>
+                <li>
+                  <strong>Combat System:</strong> Fast-paced action dengan combo
+                  yang menakjubkan
+                </li>
+                <li>
+                  <strong>Party System:</strong> Tim 3 karakter dengan sinergi
+                  unik
+                </li>
+                <li>
+                  <strong>Visual Style:</strong> Grafik anime modern dengan efek
+                  visual memukau
+                </li>
+                <li>
+                  <strong>Storyline:</strong> Cerita mendalam tentang Proxy dan
+                  Hollow
+                </li>
+              </ul>
+            </div>
+            <p>
+              Sebagai seorang <em>Proxy</em>, pemain akan membantu berbagai
+              faksi dalam menjelajahi Hollow - dimensi berbahaya yang dipenuhi
+              dengan makhluk misterius bernama Ethereal.
+            </p>
+          </div>
+        </article>
+
+        <article id="karakter">
+          <header>
+            <h2>Karakter & Agen</h2>
+          </header>
+          <div class="article-content">
+            <p>
+              Setiap agen dalam ZZZ memiliki speciality, elemen, dan gaya
+              bertarung yang unik:
+            </p>
+
+            <div class="character-grid" id="characterGrid"></div>
+
+            <div class="faction-info">
+              <h3>Faksi Utama</h3>
+              <div class="faction-list">
+                <div class="faction-item">
+                  <h4>Cunning Hares</h4>
+                  <p>
+                    Kelompok mercenary yang terkenal dengan kemampuan tempur
+                    luar biasa
+                  </p>
+                </div>
+                <div class="faction-item">
+                  <h4>Victoria Housekeeping</h4>
+                  <p>
+                    Organisasi elite yang menyediakan layanan khusus di New
+                    Eridu
+                  </p>
+                </div>
+                <div class="faction-item">
+                  <h4>Belobog Heavy Industries</h4>
+                  <p>
+                    Perusahaan konstruksi dengan teknologi engineering terdepan
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <aside>
+        <div class="sidebar-content">
+          <div class="profile-card">
+            <header>
+              <h3>Profil Developer</h3>
+            </header>
+            <div class="profile-image">
+              <img src="images/zenc.jpg" alt="Developer Avatar" />
+            </div>
+            <div class="profile-info">
+              <h4>Dhimas Admaja</h4>
+              <p class="profile-title">ZZZ Enthusiast & Web Developer</p>
+              <p class="profile-description">
+                Seorang penggemar game HoYoverse yang passionate dalam
+                pengembangan web. Senang berbagi informasi tentang dunia gaming
+                dan teknologi.
+              </p>
+              <div class="profile-stats">
+                <div class="stat">
+                  <span class="stat-number">400+</span>
+                  <span class="stat-label">Total Days Active</span>
+                </div>
+                <div class="stat">
+                  <span class="stat-number">28</span>
+                  <span class="stat-label">Agents Recruited</span>
+                </div>
+                <div class="stat">
+                  <span class="stat-number">Dhxms</span>
+                  <span class="stat-label">UID : 1300842661</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="news-widget">
+            <header>
+              <h3>Berita Terbaru</h3>
+            </header>
+            <div class="news-list" id="newsList"></div>
+          </div>
+
+          <div class="tips-widget">
+            <header>
+              <h3>Tips Gaming</h3>
+            </header>
+            <div class="tips-content">
+              <div class="tip-item">
+                <h4>Strategi Combat</h4>
+                <p>Gunakan kombinasi Chain Attack untuk damage maksimal</p>
+              </div>
+              <div class="tip-item">
+                <h4>Character Building</h4>
+                <p>Fokus pada W-Engine yang sesuai dengan role karakter</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Zenless Zone Zero Portal</h4>
+          <p>Website fan-made untuk komunitas ZZZ Indonesia</p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li>
+              <a href="https://zenless.hoyoverse.com">Official Website</a>
+            </li>
+            <li><a href="https://discord.gg/bvb3wWbX6B">My Discord</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Connect</h4>
+          <p>Bergabung dengan komunitas ZZZ untuk tips dan update terbaru!</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 ZZZ Portal. Made with ❤️ by Zenc. Game © HoYoverse.</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
